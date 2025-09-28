@@ -142,3 +142,88 @@ main {
     background-color: rgb(111, 240, 240);
     border-radius: 8px;
 }
+
+
+
+
+.box {
+    width: 100px;
+    height: 100px;
+    background-color: dodgerblue;
+    border-radius: 10px;
+    animation: bounce 3s ease-in-out infinite;
+}
+
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(100px);
+    }
+}
+
+/* Box Rotated */
+.rotate-box {
+    width: 100px;
+    height: 100px;
+    background-color: crimson;
+    animation: rotate 4s linear infinite;
+}
+
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Fade Box */
+.fade-box {
+    width: 100px;
+    height: 100px;
+    background-color: darkgreen;
+    animation: fade 3s ease-in-out infinite;
+}
+
+@keyframes fade {
+
+    0%,
+    100% {
+        opacity: 0;
+        /* Fully transparent */
+    }
+
+    50% {
+        opacity: 1;
+        /* Fully opaque */
+    }
+}
+
+/* Pulse Box */
+
+.pulse-box {
+    width: 100px;
+    height: 100px;
+    background-color: orange;
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        /* Normal size */
+    }
+
+    50% {
+        transform: scale(1.2);
+        /* 20% larger */
+    }
+}
